@@ -53,6 +53,7 @@ Separate sequences created for each dataset split and horizon.
 Models Trained
 ________________________________________
 1-Day Ahead Models
+
 •	SimpleRNN
 o	64 units, dropout 0.2
 o	Dense(32) → Dense(1)
@@ -68,6 +69,7 @@ o	Used SciKeras KerasRegressor
 o	PredefinedSplit used for train/val separation
 o	Best models evaluated on the test set
 o	Inverse-scaling used for USD-level metrics
+
 5-Day Ahead Models
 •	SimpleRNN and LSTM trained from scratch
 •	Regularized LSTM variant trained using:
@@ -76,6 +78,7 @@ o	Higher dropout
 o	Recurrent dropout
 •	Best 1-day hyperparameters reused to retrain RNN and LSTM for the 5-day horizon
 •	All models evaluated and plotted
+
 10-Day Ahead Models
 •	SimpleRNN and LSTM (with moderate dropout and recurrent dropout) trained
 •	Predictions inverse-scaled to USD
@@ -116,4 +119,5 @@ o	matplotlib
 o	scikeras
 3.	Run the script or notebook in order.
 4.	Saved models appear in models/ and checkpoints/.
+
 
